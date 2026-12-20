@@ -21,3 +21,4 @@ Figma
 
 ## Prototype Link
 https://www.figma.com/proto/MVlbQlk9Is7hrIMWZLo41p/FOOD-DELIVERY-PLATFORM?node-id=0-1&t=Ugjs5oWniuOa3yyg-1
+https://youtu.be/pP3CAI9_kZY
